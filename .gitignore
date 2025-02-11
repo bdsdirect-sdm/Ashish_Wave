@@ -4,3 +4,5 @@ admin/node_modules/
 backend/.env.development
 # frontend/.env.development
 backend/uploads/*
+config.bat
+node_modules
